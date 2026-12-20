@@ -1,7 +1,6 @@
 name: Profile Cards
 
-# Builds the contribution snake, stats card and top-languages card,
-# then publishes them to the `output` branch used by README.md.
+# Builds the stats card and publishes it to the `output` branch used by README.md.
 
 on:
   schedule:
@@ -22,19 +21,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Contribution snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            dist/snake-tactical.svg?palette=github-dark&color_snake=#E11D48&color_dots=#161B22,#1E3A5F,#2B5C94,#3B82F6,#93C5FD
-
-      # snk runs in Docker as root; hand dist/ back to the runner user
-      - name: Fix output folder ownership
-        run: sudo chown -R "$(id -u):$(id -g)" dist
-
       - name: Stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -44,37 +30,15 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           options: >-
             {"username":"${{ github.repository_owner }}",
-             "custom_title":"FIELD STATS // ${{ github.repository_owner }}",
+             "custom_title":"SERVICE RECORD",
              "show_icons":true,
              "include_all_commits":true,
-             "hide_border":false,
-             "border_radius":8,
-             "bg_color":"0B0F14",
-             "border_color":"1E3A5F",
-             "title_color":"E11D48",
-             "text_color":"E5E7EB",
-             "icon_color":"3B82F6",
-             "ring_color":"E11D48"}
-
-      - name: Top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          path: dist/top-langs.svg
-          fail_on_error: "true"
-          token: ${{ secrets.GITHUB_TOKEN }}
-          options: >-
-            {"username":"${{ github.repository_owner }}",
-             "custom_title":"ARSENAL BREAKDOWN",
-             "layout":"compact",
-             "langs_count":8,
-             "hide":"jupyter notebook,html,css,tex,batchfile,makefile,shell",
-             "hide_border":false,
-             "border_radius":8,
-             "bg_color":"0B0F14",
-             "border_color":"1E3A5F",
-             "title_color":"E11D48",
-             "text_color":"E5E7EB"}
+             "hide_border":true,
+             "bg_color":"0D0D0D",
+             "title_color":"A82020",
+             "text_color":"B0B0B0",
+             "icon_color":"A82020",
+             "ring_color":"A82020"}
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v5

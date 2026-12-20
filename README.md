@@ -1,131 +1,102 @@
-<div align="center">
+<p align="center">
+  <img src="assets/raccoon-city-leon.png" width="100%" alt="Leon in front of the Welcome to Raccoon City sign at night"/>
+</p>
 
-<img src="assets/header.svg" width="100%" alt="Field dossier: Samra Mehmood, agent Samra761, status online"/>
-
-<a href="https://github.com/Samra761">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=E11D48&center=true&vCenter=true&width=640&height=34&lines=%3E+Electrical+Engineering+%40+NUST+(MCS);%3E+Building+AI+%26+Embedded+Systems;%3E+Bare-metal+C+%E2%80%A2+Verilog+%E2%80%A2+QNX+real-time;%3E+Where%27s+everyone+going%3F+Bingo%3F;%3E+Mission+status%3A+in+progress..." alt="Electrical Engineering @ NUST (MCS) | Building AI & Embedded Systems"/>
-</a>
+<p align="center">
+  <code>September 30th, 1998. It's a day I'll never forget.</code>
+  <br/><br/>
+  <sub><b>SAMRA MEHMOOD</b> &nbsp;—&nbsp; ELECTRICAL ENGINEERING @ NUST (MCS) &nbsp;·&nbsp; 2024–2028</sub>
+</p>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/samra-mehmood"><img src="https://img.shields.io/badge/LinkedIn-0B0F14?style=for-the-badge&logo=linkedin&logoColor=3B82F6" alt="LinkedIn"/></a>
-<a href="https://github.com/Samra761"><img src="https://img.shields.io/badge/GitHub-0B0F14?style=for-the-badge&logo=github&logoColor=E5E7EB" alt="GitHub"/></a>
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_INTERNSHIPS-E11D48?style=for-the-badge&labelColor=0B0F14" alt="Status: open to internships"/>
-<img src="https://komarev.com/ghpvc/?username=Samra761&label=FIELD+CONTACTS&color=1E3A5F&style=for-the-badge&abbreviated=true" alt="Profile views"/>
+### `[ FILE 01 // PERSONNEL ]`
 
-</div>
+> I write C that talks straight to the registers, train models on data that fights back, and build systems that don't get to miss a deadline.
+>
+> Microcontrollers, machine learning, real-time systems. Field time at IESCO's 132 kV grid station and an ML internship at ITSOLERA.
+>
+> Rawalpindi. Haven't been bitten yet.
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<br/>
 
-## `// D.S.O. DOSSIER`
+### `[ FILE 02 // CASE FILES ]`
 
-```yaml
-agent:        Samra Mehmood          # codename: Samra761
-division:     B.E. Electrical Engineering — NUST, Military College of Signals (MCS), Rawalpindi
-batch:        2024 – 2028
-specialty:    [embedded systems, machine learning, real-time systems]
-field_ops:
-  - Power Systems Intern — IESCO 132 kV Grid Station I-10, Islamabad   # 8 weeks, completed
-  - ML Intern — ITSOLERA (remote)                                      # 8 weeks, completed
-current_op:   seeking internships in embedded systems & AI/ML
-```
-
-I write firmware that talks straight to the registers, train models that have to survive messy real-world data, and like it best when the two meet: hardware that thinks, and software that can't afford to miss a deadline.
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## `// LOADOUT & ARSENAL`
-
-| Slot | Gear |
-|:--|:--|
-| **PRIMARY**<br/><sub>embedded & hardware</sub> | ![C](https://img.shields.io/badge/C-0B0F14?style=for-the-badge&logo=c&logoColor=3B82F6) ![C++](https://img.shields.io/badge/C++-0B0F14?style=for-the-badge&logo=cplusplus&logoColor=3B82F6) ![AVR-GCC](https://img.shields.io/badge/AVR--GCC-0B0F14?style=for-the-badge) ![ATmega328P](https://img.shields.io/badge/ATmega328P-0B0F14?style=for-the-badge) ![8051 / 8086 ASM](https://img.shields.io/badge/8051%20%2F%208086%20ASM-0B0F14?style=for-the-badge) ![Verilog](https://img.shields.io/badge/Verilog%20HDL-0B0F14?style=for-the-badge) ![FPGA](https://img.shields.io/badge/FPGA-Nexys%20A7-1E3A5F?style=for-the-badge&labelColor=0B0F14) ![Proteus](https://img.shields.io/badge/Proteus-0B0F14?style=for-the-badge) ![Keil](https://img.shields.io/badge/Keil%20%C2%B5Vision-0B0F14?style=for-the-badge) |
-| **SECONDARY**<br/><sub>machine learning & AI</sub> | ![Python](https://img.shields.io/badge/Python-0B0F14?style=for-the-badge&logo=python&logoColor=E11D48) ![PyTorch](https://img.shields.io/badge/PyTorch-0B0F14?style=for-the-badge&logo=pytorch&logoColor=E11D48) ![PyTorch Geometric](https://img.shields.io/badge/PyTorch%20Geometric-0B0F14?style=for-the-badge) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0B0F14?style=for-the-badge&logo=scikitlearn&logoColor=E11D48) ![XGBoost](https://img.shields.io/badge/XGBoost-0B0F14?style=for-the-badge) ![OpenCV](https://img.shields.io/badge/OpenCV-0B0F14?style=for-the-badge&logo=opencv&logoColor=E11D48) ![YOLOv8](https://img.shields.io/badge/YOLOv8-0B0F14?style=for-the-badge) ![Pandas](https://img.shields.io/badge/Pandas-0B0F14?style=for-the-badge&logo=pandas&logoColor=E11D48) |
-| **SUPPORT**<br/><sub>systems & tooling</sub> | ![MATLAB](https://img.shields.io/badge/MATLAB-0B0F14?style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-0B0F14?style=for-the-badge&logo=linux&logoColor=E5E7EB) ![QNX](https://img.shields.io/badge/QNX%20OS%208.0-0B0F14?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-0B0F14?style=for-the-badge&logo=git&logoColor=E5E7EB) ![Vercel](https://img.shields.io/badge/Vercel-0B0F14?style=for-the-badge&logo=vercel&logoColor=E5E7EB) |
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## `// COMPLETED MISSIONS`
-
-| Mission | Briefing | Gear |
+| No. | Case | Report |
 |:--|:--|:--|
-| 🛡️ **[GRIDSENTINEL](https://github.com/Samra761/qnx-microgrid-shield)**<br/><sub>`qnx-microgrid-shield`</sub> | Real-time protection relay for a hospital microgrid on **QNX OS 8.0**: islands from a failing grid, sheds non-critical load and keeps life-support circuits up. Sub-millisecond median trip decision (measured in QEMU), plus a 3D digital twin and SCADA-style control center. <sub>QNX Global Hackathon 2026</sub><br/>[**▶ Live dashboard**](https://qnx-microgrid-shield.vercel.app) | C · QNX SDP 8.0 · Three.js |
-| 🔥 **[FLAME IN FREEFALL](https://github.com/Samra761/The-Blueprint-67)**<br/><sub>`The-Blueprint-67`</sub> | Microgravity combustion analytics on NASA ISS smoke-experiment telemetry: causal two-stage detection that flags overheating materials **before open flame**, then identifies the material, with a monitoring dashboard. <sub>NASA Space Apps Challenge 2026</sub> | Python · scikit-learn · LightGBM |
-| 🤖 **[WALL-E](https://github.com/Samra761/Obstacle-avoiding-robot-avr)**<br/><sub>`Obstacle-avoiding-robot-avr`</sub> | Autonomous obstacle-avoiding robot in **pure C** on the ATmega328P. Servo-swept ultrasonic scanning, Timer0/Timer1 PWM, L298N drive, direct register access, zero Arduino libraries. | C · AVR-GCC · ATmega328P |
-| 🔊 **[ACOUSTIC PdM](https://github.com/Samra761/acoustic-pdm)**<br/><sub>`acoustic-pdm`</sub> | Predictive maintenance from sound alone: spectrogram autoencoder for anomaly detection (AUROC 0.918) and a CNN fault classifier where a single microphone beats the vibration sensor (71.5% vs 65.3%). | PyTorch · Mel-spectrograms · CNN |
-| 🩺 **[SEPSIS PREDICTION](https://github.com/Samra761/Sepsis-prediction)**<br/><sub>`Sepsis-prediction`</sub> | Predicts sepsis onset **6 hours before** clinical diagnosis on 40k+ ICU patients (PhysioNet 2019), with label-noise cleaning, leakage-safe chronological splits and calibration. | XGBoost · cleanlab · Pandas |
-| 🎮 **[CYBERSHOOTER DSA](https://github.com/Samra761/Cyber-Shooter-Game-Python-DSA)**<br/><sub>`Cyber-Shooter-Game-Python-DSA`</sub> | Neon 2D arcade shooter where every bullet, enemy and explosion lives in a hand-built Stack or Queue on a custom doubly linked list. | Python · Pygame · DSA |
+| `01` | **[Gridsentinel](https://github.com/Samra761/qnx-microgrid-shield)**<br/><sub>`qnx-microgrid-shield`</sub> | Protection relay for a hospital microgrid on QNX 8.0. Grid goes down, it islands, sheds the load that doesn't matter and keeps life support running. Median trip decision under 1 ms. [Live dashboard.](https://qnx-microgrid-shield.vercel.app) |
+| `02` | **[Flame in Freefall](https://github.com/Samra761/The-Blueprint-67)**<br/><sub>`The-Blueprint-67`</sub> | Smoke detection for fires in microgravity, built on real ISS telemetry. Catches the material overheating before there's a flame. NASA Space Apps 2026. |
+| `03` | **[WALL-E](https://github.com/Samra761/Obstacle-avoiding-robot-avr)**<br/><sub>`Obstacle-avoiding-robot-avr`</sub> | Obstacle-avoiding robot. Pure C, AVR-GCC, ATmega328P. No Arduino libraries. It finds the way out on its own. |
+| `04` | **[Acoustic PdM](https://github.com/Samra761/acoustic-pdm)**<br/><sub>`acoustic-pdm`</sub> | Listens to motors and hears them dying. One microphone beat the vibration sensor at naming the fault. |
+| `05` | **[Sepsis Prediction](https://github.com/Samra761/Sepsis-prediction)**<br/><sub>`Sepsis-prediction`</sub> | Flags sepsis six hours before diagnosis from ICU time series. XGBoost, noisy labels, no leakage. |
+| `06` | **[CyberShooter DSA](https://github.com/Samra761/Cyber-Shooter-Game-Python-DSA)**<br/><sub>`Cyber-Shooter-Game-Python-DSA`</sub> | Pygame arcade shooter. Every bullet lives on a stack I wrote myself. |
+
+<sub>Older files: [geometric-immunology](https://github.com/Samra761/geometric-immunology) · [safety-gear-detection](https://github.com/Samra761/Real-Time-Safety-Gear-Detection-System) · [zero-shot-classification](https://github.com/Samra761/Zero-Shot-Image-Classification) · [reportfix](https://github.com/Samra761/reportfix)</sub>
+
+<br/>
+
+### `[ ATTACHE CASE // LOADOUT ]`
+
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=B0B0B0)
+![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=B0B0B0)
+![C](https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=B0B0B0)
+![C++](https://img.shields.io/badge/C++-111111?style=flat-square&logo=cplusplus&logoColor=B0B0B0)
+![Verilog](https://img.shields.io/badge/Verilog-111111?style=flat-square)
+![MATLAB](https://img.shields.io/badge/MATLAB-111111?style=flat-square)
+![QNX](https://img.shields.io/badge/QNX-2B3A4A?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-2B3A4A?style=flat-square&logo=linux&logoColor=B0B0B0)
+![Git](https://img.shields.io/badge/Git-2B3A4A?style=flat-square&logo=git&logoColor=B0B0B0)
+![Proteus](https://img.shields.io/badge/Proteus-2E4F3A?style=flat-square)
+![Vercel](https://img.shields.io/badge/Vercel-2E4F3A?style=flat-square&logo=vercel&logoColor=B0B0B0)
+
+<br/>
+
+### `[ SAVE ROOM // TYPEWRITER ]`
+
+<p align="center">
+  <img src="assets/typewriter-desk.jpg" width="100%" alt="Save room desk with a typewriter, ink ribbon, map, keys and herbs"/>
+</p>
 
 <details>
-<summary><b>📁 Side ops (more field reports)</b></summary>
+<summary><code>Open Ink Ribbon / Personal Notes</code></summary>
 <br/>
 
-| Op | Briefing | Gear |
-|:--|:--|:--|
-| **[Geometric Immunology](https://github.com/Samra761/geometric-immunology)** | GNN pipeline predicting TCR–pMHC binding from 3D molecular structures | PyTorch Geometric · GNNs |
-| **[Real-Time Safety Gear Detection](https://github.com/Samra761/Real-Time-Safety-Gear-Detection-System)** | Live PPE detection on a webcam feed | YOLOv8 · OpenCV |
-| **[Zero-Shot Image Classification](https://github.com/Samra761/Zero-Shot-Image-Classification)** | Fine-grained bird classification using LLM-generated visual descriptions instead of hand-made attributes | Python · zero-shot learning |
-| **[ReportFix](https://github.com/Samra761/reportfix)** | Campus issue reporting in English and Roman Urdu, auto-routed to the right department | Python · NLP |
+<pre>
+GAMES ......... Resident Evil. Genshin Impact. Valorant.
+QUOTE ......... "Where's everyone going? Bingo?"
 
-</details>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## `// FIELD STATS`
-
-<div align="center">
-
-<img height="175" src="https://raw.githubusercontent.com/Samra761/Samra761/output/stats.svg" alt="GitHub stats"/>
-<img height="175" src="https://raw.githubusercontent.com/Samra761/Samra761/output/top-langs.svg" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Samra761&border=1E3A5F&border_radius=8&background=0B0F14&stroke=1E3A5F&ring=E11D48&fire=E11D48&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=E11D48&sideLabels=93C5FD&dates=64748B" alt="GitHub streak"/>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samra761/Samra761/output/snake-tactical.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Samra761/Samra761/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Samra761/Samra761/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-<details>
-<summary><b>🧳 ATTACHÉ CASE — open inventory</b></summary>
-<br/>
-
-| Slot | Item | Notes |
-|:--|:--|:--|
-| 🎮 | **Resident Evil** | Main campaign. Always check the corners. |
-| 🎮 | **Genshin Impact** | Side quest that never ends. |
-| 🎮 | **Valorant** | Tactical calls only. |
-| 🔌 | **ATmega328P** | Never leaves the case. |
-| 📡 | **HC-SR04 + SG90** | WALL-E's eyes and neck. |
-| 🧩 | **Nexys A7 FPGA** | For when C isn't low-level enough. |
+NOTE 01 ....... My robot runs on zero Arduino libraries. Registers only.
+NOTE 02 ....... Eight weeks at a 132 kV grid station. Nothing exploded.
+NOTE 03 ....... Every bullet in my arcade game is a node in a linked list.
+</pre>
 
 </details>
 
 <details>
-<summary><b>📻 RADIO LOG — latest transmissions</b></summary>
+<summary><code>[ SECRET FILE ]</code></summary>
 <br/>
-
-```text
-[HQ]    Agent, status report.
-[S761]  Robot firmware: pure C, register level. Zero Arduino libraries.
-[S761]  Relay on QNX: median trip decision under 1 ms. Hospital lights stay on.
-[S761]  Smoke detector trained on real ISS telemetry. Flags trouble before the flame.
-[S761]  Arcade game: every bullet lives on a hand-built stack.
-[S761]  Field time: 8 weeks at a 132 kV grid station.
-[HQ]    Next objective?
-[S761]  Embedded systems & AI/ML internship. Open to offers.
-[HQ]    Copy that. Over and out.
-```
-
+<p align="center">
+  <img src="assets/leon-collage.jpg" width="100%" alt="September 30th 1998 collage"/>
+</p>
 </details>
 
 <br/>
 
-<div align="center">
-<img src="assets/footer.svg" width="100%" alt="End of file"/>
-</div>
+### `[ STATUS & VITALS ]`
+
+<p align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/Samra761/Samra761/output/stats.svg" alt="GitHub stats"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=Samra761&hide_border=true&background=0D0D0D&stroke=2B3A4A&ring=A82020&fire=A82020&currStreakNum=B0B0B0&sideNums=B0B0B0&currStreakLabel=A82020&sideLabels=B0B0B0&dates=6B6B6B" alt="GitHub streak"/>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="assets/leon-silhouette.png" width="100%" alt="Silhouette of Leon aiming"/>
+</p>
+
+<p align="center">
+  <sub><code>Mission's not over.</code> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/samra-mehmood">LinkedIn</a></sub>
+  <br/>
+  <sub>Resident Evil and its characters belong to CAPCOM. Fan-made profile.</sub>
+</p>
