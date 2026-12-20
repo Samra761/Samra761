@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-night-crimson.svg",
+  "backgroundColor": "#0D0D0D",
+  "foregroundColor": "#D4D4D4",
+  "strongColor": "#A82020",
+  "weakColor": "#6B6B6B",
+  "radarColor": "#8B1E1E",
+  "growingAnimation": true,
+  "contribColors": ["#1A1C20", "#3A1616", "#5E1A1A", "#8B1E1E", "#B83232"]
+}

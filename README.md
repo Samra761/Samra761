@@ -4,20 +4,7 @@
 <tr>
 <td width="68%" valign="top">
 
-<sub><b>Evidence Locker</b></sub>
-
-<table>
-<tr>
-<td rowspan="3"><img src="assets/raccoon-city-leon.png" width="420" height="236" alt="Leon in front of the Raccoon City sign"/></td>
-<td><img src="assets/typewriter-desk.jpg" width="135" height="76" alt="Save room typewriter desk"/></td>
-</tr>
-<tr>
-<td><img src="assets/leon-silhouette.png" width="135" height="76" alt="Leon silhouette"/></td>
-</tr>
-<tr>
-<td><a href="https://github.com/Samra761?tab=repositories"><img src="assets/more-files.svg" width="135" height="55" alt="+4 more files"/></a></td>
-</tr>
-</table>
+<a href="https://github.com/Samra761?tab=repositories"><img src="assets/evidence-locker.svg" width="100%" alt="Evidence Locker: Leon at the Raccoon City sign, the save-room typewriter desk, a Leon silhouette, +4 more files"/></a>
 
 <sub>Resident Evil Showcase · Raccoon City, September 30th, 1998</sub>
 
@@ -95,6 +82,10 @@
 </td>
 </tr>
 </table>
+
+<p align="center">
+<img src="profile-3d-contrib/profile-night-crimson.svg" width="100%" alt="3D contribution skyline"/>
+</p>
 
 <p align="center">
 <img height="150" src="https://raw.githubusercontent.com/Samra761/Samra761/output/stats.svg" alt="GitHub stats"/>

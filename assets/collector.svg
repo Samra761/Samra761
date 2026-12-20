@@ -1,13 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="118" viewBox="0 0 600 118" role="img" aria-label="Engineer Collector: 12 repositories, 2 hackathons, 3 internships, 1 IEEE paper">
-  <rect width="600" height="118" fill="#111316"/>
-  <rect x="0" y="0" width="600" height="32" fill="#16191D"/>
-  <text x="20" y="21" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#D4D4D4">Engineer Collector</text>
-  <text x="20" y="74" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#E6E6E6">12</text>
-  <text x="20" y="100" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8F98A0">Repositories</text>
-  <text x="170" y="74" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#E6E6E6">2</text>
-  <text x="170" y="100" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8F98A0">Hackathons</text>
-  <text x="320" y="74" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#E6E6E6">3</text>
-  <text x="320" y="100" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8F98A0">Internships</text>
-  <text x="470" y="74" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#E6E6E6">1</text>
-  <text x="470" y="100" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8F98A0">IEEE Paper</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="624" height="152" viewBox="0 0 624 152" role="img" aria-label="Engineer Collector: 12 repositories, 2 hackathons, 3 internships, 1 IEEE paper">
+  <title>Engineer Collector</title>
+  <defs>
+    <filter id="c-lift" x="-8%" y="-15%" width="116%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#000" flood-opacity="0.7"/>
+    </filter>
+    <filter id="c-sink" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.6"/>
+    </filter>
+    <linearGradient id="c-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1D22"/><stop offset="0.55" stop-color="#121417"/><stop offset="1" stop-color="#0D0E10"/>
+    </linearGradient>
+    <linearGradient id="c-sheen" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.07"/><stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.015"/><stop offset="0.46" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="c-spec-h" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/><stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0.06"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="c-spec-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.26"/><stop offset="0.7" stop-color="#FFFFFF" stop-opacity="0.03"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="c-rim-red" cx="1" cy="1" r="0.75">
+      <stop offset="0" stop-color="#8B1E1E" stop-opacity="0.22"/><stop offset="1" stop-color="#8B1E1E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c-rim-blue" cx="0" cy="0" r="0.6">
+      <stop offset="0" stop-color="#2B3A4A" stop-opacity="0.35"/><stop offset="1" stop-color="#2B3A4A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="c-edge-red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B1E1E" stop-opacity="0"/><stop offset="0.7" stop-color="#8B1E1E" stop-opacity="0.35"/><stop offset="1" stop-color="#A82020" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="c-bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E2227"/><stop offset="1" stop-color="#15181C"/></linearGradient>
+  </defs>
+  
+  <g filter="url(#c-lift)"><rect x="12" y="12" width="600" height="118" rx="6" fill="url(#c-glass)"/></g>
+  <rect x="12" y="12" width="600" height="118" rx="6" fill="url(#c-rim-blue)"/>
+  <rect x="12" y="12" width="600" height="118" rx="6" fill="url(#c-rim-red)"/>
+  <rect x="12" y="12" width="600" height="118" rx="6" fill="url(#c-sheen)"/>
+  <rect x="12.5" y="12.5" width="599" height="117" rx="6" fill="none" stroke="#000" stroke-opacity="0.85"/>
+  <rect x="14" y="14" width="596" height="114" rx="5" fill="none" stroke="#000" stroke-opacity="0.45"/>
+  <path d="M18 13H606" stroke="url(#c-spec-h)" stroke-width="1.2"/>
+  <path d="M13 18V124" stroke="url(#c-spec-v)" stroke-width="1.2"/>
+  <path d="M18 129.2H606" stroke="url(#c-edge-red)" stroke-width="1"/>
+  <g transform="translate(12 12)">
+    <rect x="3" y="3" width="594" height="29" rx="4" fill="url(#c-bar)"/>
+    <path d="M3 32.5H597" stroke="#000" stroke-opacity="0.8"/>
+    <path d="M3 33.5H597" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    <text x="20" y="22" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#D4D4D4">Engineer Collector</text>
+    <path d="M150.5 44V106" stroke="#000" stroke-opacity="0.7"/><path d="M151.5 44V106" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    <path d="M300.5 44V106" stroke="#000" stroke-opacity="0.7"/><path d="M301.5 44V106" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    <path d="M450.5 44V106" stroke="#000" stroke-opacity="0.7"/><path d="M451.5 44V106" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    <text x="20" y="75.5" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#000" opacity="0.6">12</text>
+    <text x="20" y="74" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#E6E6E6">12</text>
+    <text x="20" y="100" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8F98A0">Repositories</text>
+    <text x="170" y="75.5" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#000" opacity="0.6">2</text>
+    <text x="170" y="74" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#E6E6E6">2</text>
+    <text x="170" y="100" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8F98A0">Hackathons</text>
+    <text x="320" y="75.5" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#000" opacity="0.6">3</text>
+    <text x="320" y="74" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#E6E6E6">3</text>
+    <text x="320" y="100" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8F98A0">Internships</text>
+    <text x="470" y="75.5" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#000" opacity="0.6">1</text>
+    <text x="470" y="74" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" fill="#E6E6E6">1</text>
+    <text x="470" y="100" font-family="'Motiva Sans','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8F98A0">IEEE Paper</text>
+  </g>
 </svg>
