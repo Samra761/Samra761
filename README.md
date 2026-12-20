@@ -86,12 +86,10 @@
 </table>
 
 <p align="center">
-<img src="profile-3d-contrib/profile-night-crimson.svg" width="100%" alt="3D contribution skyline"/>
-</p>
-
-<p align="center">
-<img height="150" src="https://raw.githubusercontent.com/Samra761/Samra761/output/stats.svg" alt="GitHub stats"/>
-<img height="150" src="https://streak-stats.demolab.com?user=Samra761&hide_border=true&background=0D0D0D&stroke=4A5568&ring=8B1E1E&fire=8B1E1E&currStreakNum=D4D4D4&sideNums=D4D4D4&currStreakLabel=B0B0B0&sideLabels=B0B0B0&dates=6B6B6B" alt="GitHub streak"/>
+<img width="62%" src="https://raw.githubusercontent.com/Samra761/Samra761/output/field-activity.svg" alt="FIELD ACTIVITY // PROJECT UROBOROS — contribution snake, Uroboros active, tactical encounter: A. Wesker"/>
+<img width="36%" src="https://raw.githubusercontent.com/Samra761/Samra761/output/service-record.svg" alt="SERVICE RECORD — stars, commits, PRs, issues, total contributions and streaks"/>
 </p>
 
 <p align="center"><sub><i>"Where's everyone going? Bingo?"</i></sub></p>
+
+<p align="center"><sub>Resident Evil and its characters belong to CAPCOM. Fan-made profile.</sub></p>
