@@ -4,7 +4,7 @@
 <tr>
 <td width="68%" valign="top">
 
-<sub><b>Screenshot Showcase</b></sub>
+<sub><b>Evidence Locker</b></sub>
 
 <table>
 <tr>
