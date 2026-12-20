@@ -1,3 +1,5 @@
+<p align="center"><a href="https://samra761.github.io"><img src="https://img.shields.io/badge/ENTER%20PROFILE-samra761.github.io-8B1E1E?style=flat-square&labelColor=111111" alt="Open full profile"/></a></p>
+
 <img src="assets/profile-header.svg" width="100%" alt="Samra761 · Samra Mehmood · Electrical Engineering @ NUST (2024–2028) · Rawalpindi, PK · Currently Online"/>
 
 <table>
