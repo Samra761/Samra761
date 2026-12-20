@@ -1,102 +1,104 @@
-<p align="center">
-  <img src="assets/raccoon-city-leon.png" width="100%" alt="Leon in front of the Welcome to Raccoon City sign at night"/>
-</p>
+<img src="assets/profile-header.svg" width="100%" alt="Samra761 · Samra Mehmood · Electrical Engineering @ NUST (2024–2028) · Rawalpindi, PK · Currently Online"/>
 
-<p align="center">
-  <code>September 30th, 1998. It's a day I'll never forget.</code>
-  <br/><br/>
-  <sub><b>SAMRA MEHMOOD</b> &nbsp;—&nbsp; ELECTRICAL ENGINEERING @ NUST (MCS) &nbsp;·&nbsp; 2024–2028</sub>
-</p>
+<table>
+<tr>
+<td width="68%" valign="top">
 
-<br/>
+<sub><b>Screenshot Showcase</b></sub>
 
-### `[ FILE 01 // PERSONNEL ]`
+<table>
+<tr>
+<td rowspan="3"><img src="assets/raccoon-city-leon.png" width="420" height="236" alt="Leon in front of the Raccoon City sign"/></td>
+<td><img src="assets/typewriter-desk.jpg" width="135" height="76" alt="Save room typewriter desk"/></td>
+</tr>
+<tr>
+<td><img src="assets/leon-silhouette.png" width="135" height="76" alt="Leon silhouette"/></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Samra761?tab=repositories"><img src="assets/more-files.svg" width="135" height="55" alt="+4 more files"/></a></td>
+</tr>
+</table>
 
-> I write C that talks straight to the registers, train models on data that fights back, and build systems that don't get to miss a deadline.
->
-> Microcontrollers, machine learning, real-time systems. Field time at IESCO's 132 kV grid station and an ML internship at ITSOLERA.
->
-> Rawalpindi. Haven't been bitten yet.
+<sub>Resident Evil Showcase · Raccoon City, September 30th, 1998</sub>
 
-<br/>
+<img src="assets/collector.svg" width="100%" alt="12 repositories · 2 hackathons · 3 internships · 1 IEEE paper"/>
 
-### `[ FILE 02 // CASE FILES ]`
+<sub><b>Active Case Files</b></sub>
 
-| No. | Case | Report |
-|:--|:--|:--|
-| `01` | **[Gridsentinel](https://github.com/Samra761/qnx-microgrid-shield)**<br/><sub>`qnx-microgrid-shield`</sub> | Protection relay for a hospital microgrid on QNX 8.0. Grid goes down, it islands, sheds the load that doesn't matter and keeps life support running. Median trip decision under 1 ms. [Live dashboard.](https://qnx-microgrid-shield.vercel.app) |
-| `02` | **[Flame in Freefall](https://github.com/Samra761/The-Blueprint-67)**<br/><sub>`The-Blueprint-67`</sub> | Smoke detection for fires in microgravity, built on real ISS telemetry. Catches the material overheating before there's a flame. NASA Space Apps 2026. |
-| `03` | **[WALL-E](https://github.com/Samra761/Obstacle-avoiding-robot-avr)**<br/><sub>`Obstacle-avoiding-robot-avr`</sub> | Obstacle-avoiding robot. Pure C, AVR-GCC, ATmega328P. No Arduino libraries. It finds the way out on its own. |
-| `04` | **[Acoustic PdM](https://github.com/Samra761/acoustic-pdm)**<br/><sub>`acoustic-pdm`</sub> | Listens to motors and hears them dying. One microphone beat the vibration sensor at naming the fault. |
-| `05` | **[Sepsis Prediction](https://github.com/Samra761/Sepsis-prediction)**<br/><sub>`Sepsis-prediction`</sub> | Flags sepsis six hours before diagnosis from ICU time series. XGBoost, noisy labels, no leakage. |
-| `06` | **[CyberShooter DSA](https://github.com/Samra761/Cyber-Shooter-Game-Python-DSA)**<br/><sub>`Cyber-Shooter-Game-Python-DSA`</sub> | Pygame arcade shooter. Every bullet lives on a stack I wrote myself. |
+**IEEE ICIT 2027** <sub>· under review · Dec 2026</sub><br/>
+<sub><i>Early Smoke Detection and Material Identification in Microgravity.</i> First author. Led data analysis and model evaluation on NASA microgravity fire-safety data and coordinated the co-authors.</sub>
 
-<sub>Older files: [geometric-immunology](https://github.com/Samra761/geometric-immunology) · [safety-gear-detection](https://github.com/Samra761/Real-Time-Safety-Gear-Detection-System) · [zero-shot-classification](https://github.com/Samra761/Zero-Shot-Image-Classification) · [reportfix](https://github.com/Samra761/reportfix)</sub>
+**[Flame in Freefall](https://github.com/Samra761/The-Blueprint-67)** <sub>· NASA Space Apps 2026 · Nov 2026</sub><br/>
+<sub>GitHub lead and lead systems architect for The Blueprint 67. Fire-safety analytics on NASA PSI-101 SAME, BASS, FLEX and Saffire data.</sub>
 
-<br/>
+**[Gridsentinel](https://github.com/Samra761/qnx-microgrid-shield)** <sub>· QNX Global Hackathon · Dec 2026</sub><br/>
+<sub>Hospital microgrid protection relay on QNX 8.0 with a <a href="https://qnx-microgrid-shield.vercel.app">live telemetry dashboard</a>. Trip logic verified against simulated faults and edge cases.</sub>
 
-### `[ ATTACHE CASE // LOADOUT ]`
+**[WALL-E](https://github.com/Samra761/Obstacle-avoiding-robot-avr)** <sub>· ATmega328P · Mar 2026</sub><br/>
+<sub>Bare-metal AVR C. Debugged timer and register faults, added 4-sample distance averaging and echo-timeout guards. Every build validated in Proteus first.</sub>
 
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=B0B0B0)
-![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=B0B0B0)
-![C](https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=B0B0B0)
-![C++](https://img.shields.io/badge/C++-111111?style=flat-square&logo=cplusplus&logoColor=B0B0B0)
+**[CyberShooter](https://github.com/Samra761/Cyber-Shooter-Game-Python-DSA)** <sub>· Python · Pygame · Oct–Nov 2025</sub><br/>
+<sub>Arcade shooter on stacks and queues written from scratch. No built-in collections.</sub>
+
+**Bench Work** <sub>· analog · FPGA · assembly · 2025–2026</sub><br/>
+<sub>Measured −40 V/V on a two-stage BJT amp against its Proteus sim. Verilog FSMs on a Nexys A7. 8051/8086 assembly on the AT89C51.</sub>
+
+<sub>Internship builds: [sepsis-prediction](https://github.com/Samra761/Sepsis-prediction) · [geometric-immunology](https://github.com/Samra761/geometric-immunology) · [zero-shot CLIP](https://github.com/Samra761/Zero-Shot-Image-Classification) · [acoustic-pdm](https://github.com/Samra761/acoustic-pdm)</sub>
+
+</td>
+<td width="32%" valign="top">
+
+<sub><b>Status</b></sub><br/>
+<sub>Open to Part-Time / Remote</sub>
+
+<sub><b>Experience</b></sub><br/>
+<sub>ITSOLERA · AI/ML Intern · Jun–Aug 2026</sub><br/>
+<sub>IESCO 132 kV I-10 · Intern · Jun–Aug 2026</sub><br/>
+<sub>Alkhidmat · Volunteer · Jul–Aug 2025</sub>
+
+<sub><b>Education</b></sub><br/>
+<sub>B.E. Electrical Engineering</sub><br/>
+<sub>NUST (MCS) · 5th semester</sub><br/>
+<sub>ML · Signals · Prob & Stats</sub><br/>
+<sub>Circuit Design · Microprocessors</sub>
+
+<sub><b>Loadout</b></sub><br/>
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=8B1E1E)
+![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=8B1E1E)
+![XGBoost](https://img.shields.io/badge/XGBoost-111111?style=flat-square)
+![CLIP](https://img.shields.io/badge/CLIP-111111?style=flat-square)
+![C/C++](https://img.shields.io/badge/C%2FC++-111111?style=flat-square&logo=c&logoColor=8B1E1E)
 ![Verilog](https://img.shields.io/badge/Verilog-111111?style=flat-square)
+![Assembly](https://img.shields.io/badge/Assembly-111111?style=flat-square)
 ![MATLAB](https://img.shields.io/badge/MATLAB-111111?style=flat-square)
-![QNX](https://img.shields.io/badge/QNX-2B3A4A?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-2B3A4A?style=flat-square&logo=linux&logoColor=B0B0B0)
-![Git](https://img.shields.io/badge/Git-2B3A4A?style=flat-square&logo=git&logoColor=B0B0B0)
-![Proteus](https://img.shields.io/badge/Proteus-2E4F3A?style=flat-square)
-![Vercel](https://img.shields.io/badge/Vercel-2E4F3A?style=flat-square&logo=vercel&logoColor=B0B0B0)
-
-<br/>
-
-### `[ SAVE ROOM // TYPEWRITER ]`
-
-<p align="center">
-  <img src="assets/typewriter-desk.jpg" width="100%" alt="Save room desk with a typewriter, ink ribbon, map, keys and herbs"/>
-</p>
+![QNX](https://img.shields.io/badge/QNX-4A5568?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-4A5568?style=flat-square&logo=linux&logoColor=D4D4D4)
+![Git](https://img.shields.io/badge/Git-4A5568?style=flat-square&logo=git&logoColor=D4D4D4)
+![Proteus](https://img.shields.io/badge/Proteus-4A5568?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS%20Code-4A5568?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-4A5568?style=flat-square)
+![Fault Testing](https://img.shields.io/badge/Fault%20Testing-8B1E1E?style=flat-square)
+![LLM Eval](https://img.shields.io/badge/LLM%20Eval-8B1E1E?style=flat-square)
 
 <details>
-<summary><code>Open Ink Ribbon / Personal Notes</code></summary>
-<br/>
-
-<pre>
-GAMES ......... Resident Evil. Genshin Impact. Valorant.
-QUOTE ......... "Where's everyone going? Bingo?"
-
-NOTE 01 ....... My robot runs on zero Arduino libraries. Registers only.
-NOTE 02 ....... Eight weeks at a 132 kV grid station. Nothing exploded.
-NOTE 03 ....... Every bullet in my arcade game is a node in a linked list.
-</pre>
-
+<summary><sub><b>Favorites</b></sub></summary>
+<sub>Resident Evil</sub><br/>
+<sub>Genshin Impact</sub><br/>
+<sub>Valorant</sub><br/>
+<sub><i>Interstellar</i></sub>
 </details>
 
-<details>
-<summary><code>[ SECRET FILE ]</code></summary>
-<br/>
-<p align="center">
-  <img src="assets/leon-collage.jpg" width="100%" alt="September 30th 1998 collage"/>
-</p>
-</details>
+<sub><b>Links</b></sub><br/>
+<sub><a href="mailto:samramehmood7106@gmail.com">samramehmood7106<br/>@gmail.com</a></sub><br/>
+<sub><a href="https://www.linkedin.com/in/samra-mehmood">LinkedIn</a> · <a href="https://github.com/Samra761">GitHub</a></sub>
 
-<br/>
-
-### `[ STATUS & VITALS ]`
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/Samra761/Samra761/output/stats.svg" alt="GitHub stats"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=Samra761&hide_border=true&background=0D0D0D&stroke=2B3A4A&ring=A82020&fire=A82020&currStreakNum=B0B0B0&sideNums=B0B0B0&currStreakLabel=A82020&sideLabels=B0B0B0&dates=6B6B6B" alt="GitHub streak"/>
+<img height="150" src="https://raw.githubusercontent.com/Samra761/Samra761/output/stats.svg" alt="GitHub stats"/>
+<img height="150" src="https://streak-stats.demolab.com?user=Samra761&hide_border=true&background=0D0D0D&stroke=4A5568&ring=8B1E1E&fire=8B1E1E&currStreakNum=D4D4D4&sideNums=D4D4D4&currStreakLabel=B0B0B0&sideLabels=B0B0B0&dates=6B6B6B" alt="GitHub streak"/>
 </p>
 
-<br/>
-
-<p align="center">
-  <img src="assets/leon-silhouette.png" width="100%" alt="Silhouette of Leon aiming"/>
-</p>
-
-<p align="center">
-  <sub><code>Mission's not over.</code> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/samra-mehmood">LinkedIn</a></sub>
-  <br/>
-  <sub>Resident Evil and its characters belong to CAPCOM. Fan-made profile.</sub>
-</p>
+<p align="center"><sub>Resident Evil and its characters belong to CAPCOM. Fan-made profile.</sub></p>

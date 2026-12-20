@@ -35,10 +35,10 @@ jobs:
              "include_all_commits":true,
              "hide_border":true,
              "bg_color":"0D0D0D",
-             "title_color":"A82020",
-             "text_color":"B0B0B0",
-             "icon_color":"A82020",
-             "ring_color":"A82020"}
+             "title_color":"B0B0B0",
+             "text_color":"D4D4D4",
+             "icon_color":"8B1E1E",
+             "ring_color":"8B1E1E"}
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v5
