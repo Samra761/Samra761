@@ -70,8 +70,8 @@
 <details>
 <summary><sub><b>Favorites</b></sub></summary>
 <sub>Resident Evil</sub><br/>
-<sub>Genshin Impact</sub><br/>
-<sub>Valorant</sub><br/>
+<sub>Clair Obscur: Expedition 33</sub><br/>
+<sub>Call of Duty</sub><br/>
 <sub><i>Interstellar</i></sub>
 </details>
 
@@ -92,4 +92,4 @@
 <img height="150" src="https://streak-stats.demolab.com?user=Samra761&hide_border=true&background=0D0D0D&stroke=4A5568&ring=8B1E1E&fire=8B1E1E&currStreakNum=D4D4D4&sideNums=D4D4D4&currStreakLabel=B0B0B0&sideLabels=B0B0B0&dates=6B6B6B" alt="GitHub streak"/>
 </p>
 
-<p align="center"><sub>Resident Evil and its characters belong to CAPCOM. Fan-made profile.</sub></p>
+<p align="center"><sub><i>"Where's everyone going? Bingo?"</i></sub></p>
