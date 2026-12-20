@@ -91,5 +91,3 @@
 </p>
 
 <p align="center"><sub><i>"Where's everyone going? Bingo?"</i></sub></p>
-
-<p align="center"><sub>Resident Evil and its characters belong to CAPCOM. Fan-made profile.</sub></p>
