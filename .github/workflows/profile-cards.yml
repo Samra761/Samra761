@@ -31,6 +31,10 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
             dist/snake-tactical.svg?palette=github-dark&color_snake=#E11D48&color_dots=#161B22,#1E3A5F,#2B5C94,#3B82F6,#93C5FD
 
+      # snk runs in Docker as root; hand dist/ back to the runner user
+      - name: Fix output folder ownership
+        run: sudo chown -R "$(id -u):$(id -g)" dist
+
       - name: Stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
