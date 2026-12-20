@@ -78,7 +78,7 @@
 </details>
 
 <sub><b>Links</b></sub><br/>
-<sub><a href="mailto:samramehmood7106@gmail.com">samramehmood7106<br/>@gmail.com</a></sub><br/>
+<sub><a href="mailto:samramehmood7106@gmail.com">samramehmood7106@gmail.com</a></sub><br/>
 <sub><a href="https://www.linkedin.com/in/samra-mehmood">LinkedIn</a> · <a href="https://github.com/Samra761">GitHub</a></sub>
 
 </td>
