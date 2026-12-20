@@ -68,7 +68,7 @@ jobs:
              "custom_title":"ARSENAL BREAKDOWN",
              "layout":"compact",
              "langs_count":8,
-             "hide":"jupyter notebook,html,css",
+             "hide":"jupyter notebook,html,css,tex,batchfile,makefile,shell",
              "hide_border":false,
              "border_radius":8,
              "bg_color":"0B0F14",
