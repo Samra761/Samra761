@@ -10,12 +10,9 @@
 
 <sub>Resident Evil Showcase · Raccoon City, September 30th, 1998</sub>
 
-<img src="assets/collector.svg" width="100%" alt="12 repositories · 2 hackathons · 3 internships · 1 IEEE paper"/>
+<img src="assets/collector.svg" width="100%" alt="12 repositories · 2 hackathons · 3 internships"/>
 
 <sub><b>Active Case Files</b></sub>
-
-**IEEE ICIT 2027** <sub>· under review · Dec 2026</sub><br/>
-<sub><i>Early Smoke Detection and Material Identification in Microgravity.</i> First author. Led data analysis and model evaluation on NASA microgravity fire-safety data and coordinated the co-authors.</sub>
 
 **[Flame in Freefall](https://github.com/Samra761/The-Blueprint-67)** <sub>· NASA Space Apps 2026 · Nov 2026</sub><br/>
 <sub>GitHub lead and lead systems architect for The Blueprint 67. Fire-safety analytics on NASA PSI-101 SAME, BASS, FLEX and Saffire data.</sub>
