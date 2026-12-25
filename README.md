@@ -43,7 +43,7 @@
 <sub><b>Experience</b></sub><br/>
 <sub>ITSOLERA · AI/ML Intern · Jun–Aug 2026</sub><br/>
 <sub>IESCO 132 kV I-10 · Intern · Jun–Aug 2026</sub><br/>
-<sub>Alkhidmat · Volunteer · Jul–Aug 2025</sub>
+<sub>Alkhidmat · Volunteer · Jun–Aug 2025</sub>
 
 <sub><b>Education</b></sub><br/>
 <sub>B.E. Electrical Engineering</sub><br/>
